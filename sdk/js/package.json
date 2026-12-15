@@ -1,0 +1,1 @@
+{"name":"sovereign-alpha-client","version":"1.0.0","type":"module","main":"client.js","exports":{".":"./client.js"},"description":"JS client for Sovereign Alpha Signals x402 API","license":"MIT"}
